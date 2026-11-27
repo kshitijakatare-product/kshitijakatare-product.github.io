@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Kshitija Katare | Games, Design, Learning &amp; Products</title>
+<meta name="description" content="Kshitija Katare took the scenic route: 23+ years across game art, design teaching, learning programmes and products like EdQuest and Lungoor.">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F0EEE9;color:#111;font-family:Arial,Helvetica,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:#111;text-decoration:none}
+a:hover{color:#575757}
+a:focus-visible{outline:2px solid #111;outline-offset:4px;border-radius:4px}
+*{box-sizing:border-box}
+:root{--kk-y:#FFC81E}
+.kk-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.kk-skip{position:absolute;left:-9999px;top:8px;z-index:60;background:#111;color:#F0EEE9;padding:10px 16px;border-radius:999px;font-weight:600}
+.kk-skip:focus{left:16px;color:#F0EEE9}
+.kk-nav a{padding-top:10px;padding-bottom:10px}
+.kk-on-dark:focus-visible{outline:2px solid var(--kk-y)!important;outline-offset:4px}
+.kk-pause-i{position:absolute;opacity:0;width:1px;height:1px;right:24px;top:0;z-index:3}
+.kk-pause{position:absolute;right:max(12px,calc((100% - 1160px)/2 + 24px));top:50%;transform:translateY(-50%);z-index:2;background:#F0EEE9;padding:3px 12px;border-radius:999px;font-size:12px;font-weight:600;color:#2B2B2B;cursor:pointer;box-shadow:0 0 0 8px #F0EEE9}
+.kk-pause-t::before{content:"Pause"}
+.kk-pause-i:checked + .kk-pause .kk-pause-t::before{content:"Play"}
+.kk-pause-i:focus-visible + .kk-pause{outline:2px solid #111;outline-offset:3px}
+.kk-pause-i:checked ~ .kk-track{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.kk-track{animation:none!important}.kk-ticker{overflow-x:auto}.kk-pause{display:none}}
+@media (max-width:700px){.kk-hd{flex-wrap:nowrap!important;gap:12px!important}.kk-hd>a{flex:none}.kk-nav{flex-wrap:nowrap!important;overflow-x:auto;min-width:0;flex:1;gap:10px 16px!important;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 88%,transparent);mask-image:linear-gradient(to right,#000 88%,transparent)}.kk-nav::-webkit-scrollbar{display:none}}
+@media (max-width:480px){.kk-silent{display:none!important}}
+.kk-dot{display:inline-block;width:.16em;height:.16em;margin-left:.05em;border-radius:50%;background:var(--kk-y)}
+.kk-w{display:inline-block;animation:kk-rise2 .8s cubic-bezier(.16,1,.3,1) calc(.07s*var(--i,0) + .1s) backwards;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.kk-w:hover{transform:translateY(-.04em) rotate(-2deg)}
+@keyframes kk-rise2{from{opacity:0;transform:translateY(.45em)}}
+h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
+@keyframes kk-drop{from{opacity:0;transform:translateY(-.8em)}}
+@media (prefers-reduced-motion:reduce){.kk-w,h1 .kk-dot{animation:none!important;transition:none!important}}
+@keyframes kk-rise{from{opacity:0;transform:translateY(.45em) rotate(6deg)}to{opacity:1;transform:none}}
+@keyframes kk-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes kk-fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes kk-hush{to{opacity:.2}}
+@keyframes kk-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@keyframes kk-disclaim{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+</helmet>
+
+<a class="kk-skip" href="#main">Skip to content</a>
+<header id="top" style="position:sticky;top:0;z-index:20;background:rgba(240,238,233,.96);border-bottom:1px dotted var(--kk-y)">
+  <div class="kk-hd" style="max-width:1160px;margin:0 auto;padding:0 24px;min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+    <a href="#top" aria-label="kk. home" style="text-transform:lowercase;font-weight:700;font-size:1.7rem;letter-spacing:-.04em;display:inline-block;transition:transform .5s cubic-bezier(.16,1,.3,1)" style-hover="transform:rotate(-8deg);color:#111">kk<span class="kk-dot" aria-hidden="true"></span></a>
+    <nav class="kk-nav" aria-label="Main" style="text-transform:lowercase;display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;font-size:.95rem;padding:10px 0;white-space:nowrap">
+      <a href="products.html" style="padding:10px 0;background:linear-gradient(#111,#111) left bottom/0% 1.5px no-repeat;transition:background-size .35s cubic-bezier(.16,1,.3,1)" style-hover="background-size:100% 1.5px;color:#111">Products</a>
+      <a href="artboard.html" style="padding:10px 0;background:linear-gradient(#111,#111) left bottom/0% 1.5px no-repeat;transition:background-size .35s cubic-bezier(.16,1,.3,1)" style-hover="background-size:100% 1.5px;color:#111">Artboard</a>
+      <a href="podcast-blogs.html" style="padding:10px 0;background:linear-gradient(#111,#111) left bottom/0% 1.5px no-repeat;transition:background-size .35s cubic-bezier(.16,1,.3,1)" style-hover="background-size:100% 1.5px;color:#111">Podcast &amp; Blogs</a>
+      <a href="teach-learn.html" style="padding:10px 0;background:linear-gradient(#111,#111) left bottom/0% 1.5px no-repeat;transition:background-size .35s cubic-bezier(.16,1,.3,1)" style-hover="background-size:100% 1.5px;color:#111">Teach &amp; Learn</a>
+      <a href="philosophy.html" style="padding:10px 0;background:linear-gradient(#111,#111) left bottom/0% 1.5px no-repeat;transition:background-size .35s cubic-bezier(.16,1,.3,1)" style-hover="background-size:100% 1.5px;color:#111">KK Philosophy</a>
+      <a href="hello.html" style="border:1.5px solid #111;border-radius:999px;padding:8px 16px;font-weight:600;transition:background .25s ease,color .25s ease" style-hover="background:#111;color:#F0EEE9">Say Hello</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section style="max-width:1160px;margin:0 auto;padding:clamp(56px,9vw,120px) 24px 72px;display:flex;justify-content:center;text-align:center;min-height:calc(100vh - 68px);align-items:center">
+    <div style="display:flex;flex-direction:column;align-items:center;width:100%;max-width:960px">
+      <p style="margin:0 0 28px;display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;font-size:.92rem;color:#575757;animation:kk-fade .8s cubic-bezier(.16,1,.3,1) both">
+        A little about me, beyond the job titles
+      </p>
+      <h1 aria-label="Hi, I'm Kshitija." style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2.8rem,9vw,7.2rem);line-height:.9;letter-spacing:-.06em;cursor:default">
+        <span aria-hidden="true" style="display:block;white-space:nowrap">
+          <span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 80ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(-4deg)">H</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 120ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(4deg)">i</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 160ms backwards">,</span><span style="display:inline-block;width:.28em"></span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 220ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(-4deg)">I</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 260ms backwards">'</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 300ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(3deg)">m</span>
+        </span>
+        <span aria-hidden="true" style="display:block;white-space:nowrap">
+          <span title="the k is silent" style="position:relative;display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 380ms backwards"><span style="display:inline-block;animation:kk-hush 1s cubic-bezier(.16,1,.3,1) 2s forwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.06em) rotate(-6deg)">K</span><span class="kk-silent" aria-hidden="true" style="position:absolute;right:calc(100% + .12em);top:50%;transform:translateY(-50%);display:flex;flex-direction:row;align-items:center;gap:4px;pointer-events:none;animation:kk-fade .7s cubic-bezier(.16,1,.3,1) 2.5s backwards"><span style="font-size:max(.16em,13px);font-weight:400;font-style:italic;letter-spacing:0;white-space:nowrap;color:#575757">(silent)</span><svg viewBox="0 0 28 20" style="width:max(.2em,18px);height:max(.14em,12px);overflow:visible"><path d="M2 10 C 9 4, 14 15, 25 10 M20 5 L25 10 L19 14" fill="none" stroke="#575757" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" pathLength="1" stroke-dasharray="1" style="animation:kk-draw .7s cubic-bezier(.65,0,.35,1) 2.6s backwards"></path></svg></span></span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 420ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(4deg)">s</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 460ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(-3deg)">h</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 500ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.1em) rotate(6deg)">i</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 540ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(-4deg)">t</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 580ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.1em) rotate(5deg)">i</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 620ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(-4deg)">j</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 660ms backwards;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-.08em) rotate(4deg)">a</span><span style="display:inline-block;animation:kk-rise .9s cubic-bezier(.16,1,.3,1) 700ms backwards"><span class="kk-dot" aria-hidden="true"></span></span>
+        </span>
+      </h1>
+      <p style="margin:26px 0 34px;max-width:100%;text-wrap:balance;text-transform:lowercase;font-style:italic;font-size:clamp(1.6rem,3.2vw,2.4rem);line-height:1.1;letter-spacing:-.01em;animation:kk-fade .9s cubic-bezier(.16,1,.3,1) 800ms backwards">I took the&nbsp;<span style="position:relative;display:inline-block">scenic<svg aria-hidden="true" viewBox="0 0 120 14" preserveAspectRatio="none" style="position:absolute;left:-2%;bottom:-.32em;width:104%;height:.42em;overflow:visible"><path d="M2 8 C 18 1, 34 14, 50 7 S 82 1, 98 8 S 112 11, 118 5" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" vector-effect="non-scaling-stroke" pathLength="1" stroke-dasharray="1" style="animation:kk-draw 1.4s cubic-bezier(.65,0,.35,1) 1.1s backwards"></path></svg></span> route.</p>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:12px;max-width:58ch;animation:kk-fade .9s cubic-bezier(.16,1,.3,1) 1s backwards">
+        <p style="margin:0;font-size:1.12rem;text-wrap:pretty">Over 23 years, I've moved between art, games, classrooms, learning programmes and products. <span style="display:block">I didn't plan every turn. Some of the best ones surprised me.</span></p>
+        <p style="margin:0;font-size:1.12rem;color:#575757;text-wrap:pretty">I'm still curious about what people make, what they learn, and why some ideas stick.</p>
+      </div>
+      <a href="#journey" style="margin-top:36px;display:inline-flex;align-items:center;gap:14px;font-weight:600;transition:gap .35s cubic-bezier(.16,1,.3,1);animation:kk-fade .9s cubic-bezier(.16,1,.3,1) 1.15s backwards" style-hover="gap:20px;color:#111">
+        <span aria-hidden="true" style="display:inline-grid;place-items:center;width:44px;height:44px;border:1.5px solid #111;border-radius:50%;animation:kk-bob 2.4s ease-in-out 2s infinite">↓</span>
+        Come along for a few turns
+      </a>
+    </div>
+
+
+  </section>
+
+  <section id="journey" aria-label="A few turns" style="max-width:1160px;margin:0 auto;padding:24px 24px 40px;scroll-margin-top:90px">
+
+
+    <div ref="{{ trackRef }}" style="position:relative">
+      <div aria-hidden="true" style="position:absolute;left:18.5px;top:8px;bottom:8px;width:3px;background:repeating-linear-gradient(to bottom,var(--kk-y) 0 6px,transparent 6px 12px)"></div>
+      <div aria-hidden="true" style="position:absolute;left:18.5px;top:8px;width:3px;background:var(--kk-y);height:{{ progressPct }};border-radius:2px"></div>
+
+      <sc-for list="{{ chapters }}" as="c" hint-placeholder-count="7">
+        <article id="{{ c.id }}" ref="{{ c.ref }}" aria-labelledby="{{ c.hid }}" style="position:relative;padding:0 0 88px 72px;scroll-margin-top:110px">
+          <span aria-hidden="true" style="position:absolute;left:8px;top:10px;width:24px;height:24px;border-radius:50%;border:2px solid #111;background:{{ c.dotBg }};box-shadow:0 0 0 6px #F0EEE9;transform:{{ c.dotScale }};transition:background .3s ease,transform .5s cubic-bezier(.16,1,.3,1)"></span>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px 56px;opacity:{{ c.opacity }};transform:{{ c.shift }};transition:opacity .5s ease,transform .7s cubic-bezier(.16,1,.3,1)">
+            <div>
+              <div aria-hidden="true" style="font-weight:700;font-size:clamp(3.4rem,7vw,5.4rem);line-height:.82;letter-spacing:-.06em;font-variant-numeric:tabular-nums;color:{{ c.numFill }};-webkit-text-stroke:1.5px #111;transition:color .5s ease">{{ c.num }}</div>
+              <p style="margin:16px 0 4px;font-style:italic;font-size:1.3rem;line-height:1.2">{{ c.kicker }}</p>
+              <p style="margin:0;font-size:.82rem;color:#575757;font-variant-numeric:tabular-nums">{{ c.when }}</p>
+            </div>
+            <div style="grid-column:span 2;min-width:0;max-width:600px">
+              <h2 id="{{ c.hid }}" style="text-transform:lowercase;margin:0 0 14px;font-weight:700;font-size:clamp(1.7rem,3.2vw,2.4rem);line-height:1.02;letter-spacing:-.04em;text-wrap:balance">{{ c.title }}</h2>
+              <p style="margin:0 0 18px;font-size:1.06rem;max-width:54ch;text-wrap:pretty">{{ c.body }}</p>
+              <ul aria-label="Keywords" style="list-style:none;margin:0 0 22px;padding:0;display:flex;flex-wrap:wrap;gap:6px">
+                <sc-for list="{{ c.tagList }}" as="t" hint-placeholder-count="4">
+                  <li style="font-size:.8rem;line-height:1;padding:7px 11px;white-space:nowrap;border:1px solid rgba(17,17,17,.28);border-radius:999px;transition:background .25s ease,color .25s ease,border-color .25s ease,transform .35s cubic-bezier(.16,1,.3,1);cursor:default" style-hover="background:#111;color:#F0EEE9;border-color:#111;transform:translateY(-2px) rotate(-1.5deg)">{{ t }}</li>
+                </sc-for>
+              </ul>
+              <a href="{{ c.href }}" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600;background:linear-gradient(#111,#111) left calc(100% - 10px)/100% 1.5px no-repeat;transition:gap .35s cubic-bezier(.16,1,.3,1)" style-hover="gap:14px;color:#111">{{ c.link }} <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width:1160px;margin:0 auto;padding:0 24px 96px">
+    <div style="background:#111;color:#F0EEE9;border-radius:28px;padding:clamp(32px,6vw,72px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:32px 56px;align-items:end">
+      <div>
+        <p style="margin:0 0 14px;font-style:italic;font-size:1.4rem;color:#C9C6BF">The road doesn't end here.</p>
+        <h2 style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2.2rem,5vw,3.6rem);line-height:.98;letter-spacing:-.055em">Know something worth<br>talking about?</h2>
+      </div>
+      <div>
+        <p style="margin:0 0 24px;max-width:42ch;color:#E4E1DA;text-wrap:pretty">I'm always up for an interesting conversation: about products, stories, teaching, or something neither of us has tried yet.</p>
+        <a class="kk-on-dark" href="hello.html" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;background:#F0EEE9;color:#111;border-radius:999px;padding:12px 24px;font-weight:600;transition:gap .35s cubic-bezier(.16,1,.3,1),transform .35s cubic-bezier(.16,1,.3,1)" style-hover="gap:16px;color:#111;transform:rotate(-2deg)">Say Hello <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer style="border-top:1px dotted var(--kk-y)">
+  <div class="kk-ticker" role="note" aria-label="Fine print" style="position:relative;overflow:hidden;border-bottom:1px dotted var(--kk-y);padding:13px 0">
+    <span class="kk-sr">Fine print: Not ATS friendly. Light on jargon. AI prototyped, no designers harmed. Manager level: pro max. Decent IQ, amazing EQ, obnoxious JQ.</span>
+    <input type="checkbox" id="kk-pause" class="kk-pause-i" aria-label="Pause the scrolling fine print">
+    <label for="kk-pause" class="kk-pause" aria-hidden="true"><span class="kk-pause-t"></span></label>
+    <div class="kk-track" aria-hidden="true" style="display:flex;width:max-content;gap:22px;white-space:nowrap;font-size:13px;letter-spacing:.02em;color:#2B2B2B;animation:kk-disclaim 60s linear infinite" style-hover="animation-play-state:paused">
+      <span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped, no designers harmed</span><span aria-hidden="true">✳</span><span>Manager level: pro max</span><span aria-hidden="true">✳</span><span>Decent IQ, amazing EQ, obnoxious JQ</span><span aria-hidden="true">✳</span><span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped, no designers harmed</span><span aria-hidden="true">✳</span><span>Manager level: pro max</span><span aria-hidden="true">✳</span><span>Decent IQ, amazing EQ, obnoxious JQ</span><span aria-hidden="true">✳</span>
+    </div>
+  </div>
+  <div style="max-width:1160px;margin:0 auto;padding:24px 24px 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.94rem;color:#575757">
+    <span>© 2026 Kshitija Katare · Still learning.</span>
+    <div style="display:flex;gap:20px">
+      <a href="https://www.linkedin.com/in/kshitijakatare/" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 0">LinkedIn ↗</a>
+      <a href="https://www.youtube.com/@sochoaurseekhosaga" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 0">Podcast ↗</a>
+    </div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#111111&quot;,&quot;options&quot;:[&quot;#111111&quot;,&quot;#575757&quot;],&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Timeline&quot;},&quot;showProgress&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Timeline&quot;},&quot;dimUpcoming&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Timeline&quot;}}">
+const CHAPTERS = [
+  {kicker:'The first spark',when:'2002–2014',title:'It began with pixels.',body:'Advertising, game art, animation. I learnt to notice the details, try again and make room for happy accidents. Indiagames, Gameloft and EA were part of that adventure.',href:'artboard.html',link:'Wander into Artboard',tags:['game art','animation','advertising','Indiagames','Gameloft','EA']},
+  {kicker:'An unexpected favourite',when:'2014 onwards',title:'Then came the classroom.',body:"I moved into teaching design. Students are wonderfully good at questioning things you've stopped questioning yourself. I learnt at least as much about listening as explaining.",href:'teach-learn.html',link:'Teach & Learn',tags:['design education','communication design','gamification','NMIMS School of Design']},
+  {kicker:'Full circle, almost',when:'2021–2023',title:'Games again. A different seat.',body:'I returned as a game producer. Fewer pixels to nudge, more people, decisions and deadlines to bring together. Still creative. Just a different sort of puzzle.',href:'artboard.html',link:'The creative years',tags:['game production','Dot9 Games','teams & deadlines']},
+  {kicker:'A bigger classroom',when:'2023–2026',title:'Learning needed to reach further.',body:"With edba Academy, we brought students, colleges and industry into the same conversations, through programmes, hackathons, internships and real projects. Access shouldn't feel like luck.",href:'teach-learn.html',link:'Learning & community',tags:['edba Academy','EmpowerHer in Tech','hackathons','internships']},
+  {kicker:'The present chapter',when:'2026 – now',title:'Now, the puzzles are products.',body:'Today I work with teams on EdQuest and Lungoor, where learning, AI and everyday human behaviour meet. Some days it starts with a roadmap. Most days, with a question.',href:'products.html',link:'Explore Products',tags:['EdQuest','Lungoor','AI products','voice-first AI']},
+  {kicker:'A side road I like',when:'All along',title:"And I've always loved a good story.",body:"Writing, scripting and producing conversations for Socho Aur Seekho Saga brought that home. Listening closely is a skill of its own. I'd like to spend more time with words, too.",href:'podcast-blogs.html',link:'Podcast & Blogs',tags:['Socho Aur Seekho Saga','scripting','podcast production','writing']},
+  {kicker:'An unfinished chapter',when:'Next',title:"The next turn? We'll see.",body:"I'm happy to change my mind when I learn something new. Ambition is good company; so are boundaries. I'd like to keep both, wherever the road goes.",href:'philosophy.html',link:'A little KK Philosophy',tags:['unlearning','curiosity','boundaries']}
+];
+
+class Component extends DCLogic {
+  state = { active: -1, progress: 0, narrow: typeof window !== "undefined" && window.innerWidth < 700 };
+  els = [];
+  refs = CHAPTERS.map((_, i) => el => { this.els[i] = el; });
+  track = null;
+  trackRef = el => { this.track = el; };
+
+  componentDidMount() {
+    this.onScroll = () => {
+      const mid = window.innerHeight * 0.6;
+      let active = -1;
+      this.els.forEach((el, i) => { if (el && el.getBoundingClientRect().top < mid) active = i; });
+      let progress = 0;
+      if (this.track) {
+        const r = this.track.getBoundingClientRect();
+        progress = Math.max(0, Math.min(1, (mid - r.top) / r.height));
+      }
+      if (active !== this.state.active || Math.abs(progress - this.state.progress) > 0.002) this.setState({ active, progress });
+    };
+    this.raf = null; this.onScrollRaf = () => { if (this.raf) return; this.raf = requestAnimationFrame(() => { this.raf = null; this.onScroll(); }); }; window.addEventListener('scroll', this.onScrollRaf, { passive: true });
+    this.onResize = () => { const n = window.innerWidth < 700; if (n !== this.state.narrow) this.setState({ narrow: n }); this.onScroll(); };
+    window.addEventListener('resize', this.onResize);
+    this.onResize();
+  }
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScrollRaf); cancelAnimationFrame(this.raf);
+    window.removeEventListener('resize', this.onResize);
+  }
+
+  renderVals() {
+    const accent = this.props.accent ?? '#111111';
+    const dim = this.props.dimUpcoming ?? true;
+    const { active, progress } = this.state;
+    return {
+      accent,
+      heroCols: this.state.narrow ? "minmax(0,1fr)" : "minmax(0,1.35fr) minmax(0,.75fr)",
+      routeDisplay: this.state.narrow ? "none" : "block",
+      progressPct: (this.props.showProgress ?? true) ? `max(0px, calc(${(progress * 100).toFixed(2)}% - 16px))` : '0px',
+      trackRef: this.trackRef,
+      chapters: CHAPTERS.map((c, i) => {
+        const reached = !dim || i <= active;
+        return {
+          ...c,
+          id: 'ch-' + (i + 1),
+          hid: 'ch-' + (i + 1) + '-title',
+          num: String(i + 1).padStart(2, '0'),
+          ref: this.refs[i],
+          tagList: c.tags,
+          dotBg: i <= active ? accent : '#F0EEE9',
+          dotScale: i === active ? 'scale(1.2)' : 'scale(1)',
+          numFill: i <= active ? '#111' : 'transparent',
+          opacity: reached ? 1 : 0.4,
+          shift: reached ? 'none' : 'translateY(14px)'
+        };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

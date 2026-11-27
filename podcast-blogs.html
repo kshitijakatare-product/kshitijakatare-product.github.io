@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Podcast & Blogs | Writing, Editing & Podcast | Kshitija Katare</title>
+<meta name="description" content="Writing, editing, scripts, product communication and the Socho Aur Seekho Saga podcast by Kshitija Katare, including her blog archive.">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#F0EEE9;color:#111;font-family:Arial,Helvetica,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:#111;text-decoration:none}
+a:hover{color:#575757}
+a:focus-visible,button:focus-visible{outline:2px solid #111;outline-offset:3px}
+*{box-sizing:border-box}
+:root{--kk-y:#FFC81E}
+.kk-sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.kk-skip{position:absolute;left:-9999px;top:8px;z-index:60;background:#111;color:#F0EEE9;padding:10px 16px;border-radius:999px;font-weight:600}
+.kk-skip:focus{left:16px;color:#F0EEE9}
+.kk-nav a{padding-top:10px;padding-bottom:10px}
+.kk-on-dark:focus-visible{outline:2px solid var(--kk-y)!important;outline-offset:4px}
+.kk-pause-i{position:absolute;opacity:0;width:1px;height:1px;right:24px;top:0;z-index:3}
+.kk-pause{position:absolute;right:max(12px,calc((100% - 1160px)/2 + 24px));top:50%;transform:translateY(-50%);z-index:2;background:#F0EEE9;padding:3px 12px;border-radius:999px;font-size:12px;font-weight:600;color:#2B2B2B;cursor:pointer;box-shadow:0 0 0 8px #F0EEE9}
+.kk-pause-t::before{content:"Pause"}
+.kk-pause-i:checked + .kk-pause .kk-pause-t::before{content:"Play"}
+.kk-pause-i:focus-visible + .kk-pause{outline:2px solid #111;outline-offset:3px}
+.kk-pause-i:checked ~ .kk-track{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.kk-track{animation:none!important}.kk-ticker{overflow-x:auto}.kk-pause{display:none}}
+@media (max-width:700px){.kk-hd{flex-wrap:nowrap!important;gap:12px!important}.kk-hd>a{flex:none}.kk-nav{flex-wrap:nowrap!important;overflow-x:auto;min-width:0;flex:1;gap:10px 16px!important;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 88%,transparent);mask-image:linear-gradient(to right,#000 88%,transparent)}.kk-nav::-webkit-scrollbar{display:none}}
+.kk-dot{display:inline-block;width:.16em;height:.16em;margin-left:.05em;border-radius:50%;background:var(--kk-y)}
+[style*="background:#fff;border-radius"]{transition:transform .7s cubic-bezier(.16,1,.3,1),border-radius .7s cubic-bezier(.16,1,.3,1)}
+@media (hover:hover){[style*="background:#fff;border-radius"]:hover{transform:translateY(-8px) rotate(-.6deg);border-radius:34px}}
+@keyframes kk-in{from{opacity:0;transform:translateY(34px) scale(.97)}}
+@keyframes kk-in-t{from{opacity:0;transform:translateY(.5em)}}
+@supports (animation-timeline:view()){[style*="background:#fff;border-radius"]{animation:kk-in linear backwards;animation-timeline:view();animation-range:entry 0% entry 45%}main h2:not([style*="opacity"]),main h3:not([style*="opacity"]){animation:kk-in-t linear backwards;animation-timeline:view();animation-range:entry 0% entry 40%}}
+@media (prefers-reduced-motion:reduce){[style*="background:#fff;border-radius"],main h2,main h3{animation:none!important;transition:none!important}}
+.kk-w{display:inline-block;animation:kk-rise2 .8s cubic-bezier(.16,1,.3,1) calc(.07s*var(--i,0) + .1s) backwards;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.kk-w:hover{transform:translateY(-.04em) rotate(-2deg)}
+@keyframes kk-rise2{from{opacity:0;transform:translateY(.45em)}}
+h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
+@keyframes kk-drop{from{opacity:0;transform:translateY(-.8em)}}
+@media (prefers-reduced-motion:reduce){.kk-w,h1 .kk-dot{animation:none!important;transition:none!important}}
+@keyframes kk-disclaim{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+</helmet>
+
+<a class="kk-skip" href="#main">Skip to content</a>
+<header id="top" style="position:sticky;top:0;z-index:20;background:rgba(240,238,233,.96);border-bottom:1px dotted var(--kk-y)">
+  <div class="kk-hd" style="max-width:1160px;margin:0 auto;padding:0 24px;min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap">
+    <a href="index.html" style="text-transform:lowercase;font-weight:700;font-size:1.7rem;letter-spacing:-.04em" aria-label="kk. home">kk<span class="kk-dot" aria-hidden="true"></span></a>
+    <nav class="kk-nav" aria-label="Main" style="text-transform:lowercase;display:flex;gap:10px 22px;align-items:center;flex-wrap:wrap;font-size:.95rem;padding:10px 0;white-space:nowrap">
+      <a href="products.html">Products</a>
+      <a href="artboard.html">Artboard</a>
+      <a href="podcast-blogs.html" aria-current="page" style="font-weight:700;border-bottom:1.5px solid #111">Podcast &amp; Blogs</a>
+      <a href="teach-learn.html">Teach &amp; Learn</a>
+      <a href="philosophy.html">KK Philosophy</a>
+      <a href="hello.html" style="border:1.5px solid #111;border-radius:999px;padding:8px 16px;font-weight:600" style-hover="background:#111;color:#F0EEE9">Say Hello</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section style="max-width:1160px;margin:0 auto;padding:88px 24px 64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px 56px;align-items:end">
+    <div>
+      <p style="margin:0 0 18px;font-size:.92rem;color:#575757">03 / Podcast &amp; Blogs</p>
+      <h1 style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2.8rem,7vw,5.4rem);line-height:.95;letter-spacing:-.055em"><span class="kk-w" style="--i:0">Sometimes</span> <span class="kk-w" style="--i:1">the</span> <span class="kk-w" style="--i:2">work</span> <span class="kk-w" style="--i:3">is</span> <span class="kk-w" style="--i:4">finding</span> <span class="kk-w" style="--i:5">the</span> <span class="kk-w" style="--i:6">right</span> <span class="kk-w" style="--i:7">words</span><span class="kk-dot" aria-hidden="true"></span></h1>
+    </div>
+    <p style="margin:0;font-size:1.1rem;max-width:52ch;text-wrap:pretty">I've spent a fair amount of time turning ideas into scripts, learning material, product stories, social posts and conversations. I enjoy writing that makes something complicated feel understandable without flattening the personality out of it. I'd like to do more of that.</p>
+  </section>
+
+  <section id="podcast" aria-labelledby="podcast-h" style="max-width:1160px;margin:0 auto;padding:0 24px 96px">
+    <div style="border-top:1.5px solid #111;padding-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 56px;align-items:end">
+      <div>
+        <p style="margin:0 0 16px;font-size:.88rem;color:#575757">Podcast · A story project</p>
+        <h2 id="podcast-h" style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1;letter-spacing:-.05em">Socho Aur Seekho Saga</h2>
+        <ul aria-label="Topics" style="list-style:none;margin:22px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px">
+          <sc-for list="{{ podTags }}" as="t" hint-placeholder-count="5">
+            <li style="display:inline-flex;align-items:center;gap:7px;padding:7px 14px 7px 11px;border:1.5px solid #111;border-radius:999px;font-size:.85rem;font-weight:600;line-height:1"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg>{{ t.label }}</li>
+          </sc-for>
+        </ul>
+      </div>
+      <div>
+        <p style="margin:0 0 12px;max-width:56ch;text-wrap:pretty">I managed the whole thing end to end: concept planning, scripts, guest research and coordination, production and hosting, across 12 episodes. I enjoyed the preparation as much as the interviews. Listening properly is underrated.</p>
+        <p style="margin:0 0 20px;max-width:56ch;text-wrap:pretty">It was my first chapter in podcasting, and a lovely one. I'm looking forward to the next.</p>
+        <a href="https://www.youtube.com/@sochoaurseekhosaga" target="_blank" rel="noopener noreferrer" style="display:inline-flex;align-items:center;min-height:44px;background:#111;color:#F0EEE9;border-radius:999px;padding:10px 20px;font-weight:600" style-hover="background:#333;color:#F0EEE9">Watch the series on YouTube ↗</a>
+      </div>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;margin:48px 0 16px">
+      <div><p style="margin:0 0 2px;font-weight:700;font-size:1.2rem">Episodes</p><p style="margin:0;font-size:.9rem;color:#575757">Hosted by Kshitija</p></div>
+      <div style="display:flex;gap:10px">
+        <button onClick="{{ prevEp }}" aria-label="Scroll back" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #111;background:transparent;font-size:1.1rem;cursor:pointer;color:#111" style-hover="background:#111;color:#F0EEE9">←</button>
+        <button onClick="{{ nextEp }}" aria-label="Scroll forward" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #111;background:transparent;font-size:1.1rem;cursor:pointer;color:#111" style-hover="background:#111;color:#F0EEE9">→</button>
+      </div>
+    </div>
+    <div ref="{{ epRef }}" style="display:grid;grid-auto-flow:column;grid-auto-columns:min(86%,440px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px;scrollbar-width:thin">
+      <sc-for list="{{ episodes }}" as="e" hint-placeholder-count="4">
+        <a href="{{ e.url }}" target="_blank" rel="noopener noreferrer" style="scroll-snap-align:start;display:flex;flex-direction:column;gap:12px" style-hover="color:#111">
+          <div style="position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#DAD7D0">
+            <img src="{{ e.thumb }}" alt="{{ e.title }}" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block">
+            <span style="position:absolute;left:12px;bottom:12px;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#F0EEE9;color:#111">▶</span>
+          </div>
+          <div>
+            <p style="margin:0 0 2px;font-size:.85rem;color:#575757">{{ e.num }}</p>
+            <h3 style="margin:0;font-weight:700;font-size:1.08rem;line-height:1.25;text-wrap:pretty">{{ e.title }}</h3>
+          </div>
+        </a>
+      </sc-for>
+      <a href="https://www.youtube.com/@sochoaurseekhosaga" target="_blank" rel="noopener noreferrer" style="scroll-snap-align:start;aspect-ratio:16/9;border-radius:18px;border:1.5px solid #111;display:grid;place-items:center;text-align:center;padding:20px;font-weight:700;font-size:1.1rem" style-hover="background:#111;color:#F0EEE9">All episodes on YouTube ↗</a>
+    </div>
+
+    <div style="display:flex;justify-content:space-between;align-items:end;gap:16px;margin:56px 0 16px">
+      <div><p style="margin:0 0 2px;font-weight:700;font-size:1.2rem">Shorts</p><p style="margin:0;font-size:.9rem;color:#575757">Quick moments from the conversations</p></div>
+      <div style="display:flex;gap:10px">
+        <button onClick="{{ prevSh }}" aria-label="Scroll back" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #111;background:transparent;font-size:1.1rem;cursor:pointer;color:#111" style-hover="background:#111;color:#F0EEE9">←</button>
+        <button onClick="{{ nextSh }}" aria-label="Scroll forward" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #111;background:transparent;font-size:1.1rem;cursor:pointer;color:#111" style-hover="background:#111;color:#F0EEE9">→</button>
+      </div>
+    </div>
+    <div ref="{{ shRef }}" style="display:grid;grid-auto-flow:column;grid-auto-columns:min(46%,200px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px;scrollbar-width:thin">
+      <sc-for list="{{ shorts }}" as="e" hint-placeholder-count="3">
+        <a href="{{ e.url }}" target="_blank" rel="noopener noreferrer" style="scroll-snap-align:start;display:flex;flex-direction:column;gap:10px" style-hover="color:#111">
+          <div style="position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#E4E1DA;color:#111;border:1px solid rgba(17,17,17,.12);display:flex;flex-direction:column;justify-content:space-between;padding:16px;transition:transform .45s cubic-bezier(.16,1,.3,1)" style-hover="transform:translateY(-4px) rotate(-1deg)">
+            <span style="font-size:.72rem;color:#575757">Socho Aur Seekho Saga</span>
+            <span style="font-weight:700;font-size:1.02rem;line-height:1.2;letter-spacing:-.01em;text-wrap:balance">{{ e.title }}</span>
+            <sc-if value="{{ e.hasThumb }}" hint-placeholder-val="{{ false }}">
+              <img src="{{ e.thumb }}" alt="{{ e.title }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+            </sc-if>
+            <span style="position:absolute;right:12px;bottom:12px;display:inline-grid;place-items:center;width:36px;height:36px;border-radius:50%;background:#111;color:#F0EEE9;font-size:.8rem">▶</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:2px">
+            <h3 style="margin:0;font-weight:700;font-size:.92rem;line-height:1.25;text-wrap:pretty">{{ e.title }}</h3>
+            <span style="font-size:.8rem;color:#575757">{{ e.views }}</span>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <section aria-labelledby="writing-h" style="max-width:1160px;margin:0 auto;padding:0 24px 96px">
+    <div style="border-top:1.5px solid #111;padding-top:24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px 56px;align-items:end">
+      <div>
+        <p style="margin:0 0 20px;font-size:.88rem;color:#575757">What I enjoy writing</p>
+        <h2 id="writing-h" aria-label="Clear, useful, human." style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(3rem,8vw,6.2rem);line-height:.9;letter-spacing:-.06em">
+          <span aria-hidden="true" style="display:block">Clear,</span>
+          <span aria-hidden="true" style="display:block">useful,</span>
+          <span aria-hidden="true" style="display:block">human.</span>
+        </h2>
+      </div>
+      <div>
+        <ul aria-label="Writing I do" style="list-style:none;margin:0 0 28px;padding:0;border-top:1px dotted var(--kk-y)">
+          <sc-for list="{{ tags }}" as="t" hint-placeholder-count="5">
+            <li style="display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px dotted var(--kk-y);font-size:1.15rem;font-weight:600;transition:padding .45s cubic-bezier(.16,1,.3,1)" style-hover="padding-left:10px">{{ t.label }}<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg></li>
+          </sc-for>
+        </ul>
+        <p style="margin:0;font-style:italic;font-size:1.1rem;line-height:1.4;max-width:40ch;color:#575757">The real test is whether someone else understands what you're trying to say.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="blogs" aria-labelledby="blog-h" style="max-width:1160px;margin:0 auto;padding:0 24px 96px">
+    <div style="border-top:1.5px solid #111;padding-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px 56px;align-items:end;margin-bottom:28px">
+      <div>
+        <p style="margin:0 0 16px;font-size:.88rem;color:#575757">From the archive</p>
+        <h2 id="blog-h" style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1;letter-spacing:-.05em">The blog.</h2>
+      </div>
+      <p style="margin:0;max-width:52ch;text-wrap:pretty">Some posts came from classrooms or creative work, others from whatever I was learning at the time. They belong here, even if I'd write parts differently today.</p>
+    </div>
+    <div style="display:flex;justify-content:flex-end;margin:-8px 0 16px"><div style="display:flex;gap:10px">
+        <button onClick="{{ prevBl }}" aria-label="Scroll back" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #111;background:transparent;font-size:1.1rem;cursor:pointer;color:#111" style-hover="background:#111;color:#F0EEE9">←</button>
+        <button onClick="{{ nextBl }}" aria-label="Scroll forward" style="width:44px;height:44px;border-radius:50%;border:1.5px solid #111;background:transparent;font-size:1.1rem;cursor:pointer;color:#111" style-hover="background:#111;color:#F0EEE9">→</button>
+      </div></div>
+    <div ref="{{ blRef }}" style="display:grid;grid-auto-flow:column;grid-auto-columns:min(84%,340px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px;scrollbar-width:thin">
+      <sc-for list="{{ posts }}" as="p" hint-placeholder-count="4">
+        <a href="{{ p.href }}" style="scroll-snap-align:start;display:flex;flex-direction:column;gap:12px;background:#fff;border-radius:20px;overflow:hidden" style-hover="color:#111">
+          <div style="position:relative;aspect-ratio:16/10;background:#111;color:#F0EEE9;display:grid;place-items:end start;padding:18px;overflow:hidden">
+            <span style="text-transform:lowercase;font-weight:700;font-size:1.3rem;line-height:1.1;letter-spacing:-.02em;max-width:16ch">{{ p.title }}</span>
+            <sc-if value="{{ p.hasCover }}" hint-placeholder-val="{{ true }}">
+              <img src="{{ p.cover }}" alt="{{ p.title }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+            </sc-if>
+          </div>
+          <div style="padding:4px 20px 22px;display:flex;flex-direction:column;gap:6px">
+            <span style="font-size:.85rem;color:#575757">{{ p.date }}</span>
+            <span style="font-weight:700;font-size:1.08rem;line-height:1.3">{{ p.title }}</span>
+            <ul aria-label="Keywords" style="list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px">
+              <sc-for list="{{ p.tags }}" as="t" hint-placeholder-count="2">
+                <li style="display:inline-flex;align-items:center;gap:6px;padding:6px 12px 6px 9px;background:#F0EEE9;border-radius:999px;font-size:.8rem;font-weight:600;line-height:1"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="{{ t.d }}"></path></svg>{{ t.label }}</li>
+              </sc-for>
+            </ul>
+          </div>
+        </a>
+      </sc-for>
+    </div>
+  </section>
+
+  <section style="max-width:1160px;margin:0 auto;padding:0 24px 96px">
+    <div style="background:#111;color:#F0EEE9;border-radius:28px;padding:clamp(32px,6vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;align-items:end">
+      <h2 style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1;letter-spacing:-.05em">Got an idea?</h2>
+      <div>
+        <p style="margin:0 0 22px;color:#E4E1DA">Products · Writing · Teaching · Ideas</p>
+        <a class="kk-on-dark" href="hello.html" style="display:inline-flex;align-items:center;min-height:44px;background:#F0EEE9;color:#111;border-radius:999px;padding:10px 22px;font-weight:600" style-hover="background:#fff;color:#111">Say hello →</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer style="border-top:1px dotted var(--kk-y)">
+  <div class="kk-ticker" role="note" aria-label="Fine print" style="position:relative;overflow:hidden;border-bottom:1px dotted var(--kk-y);padding:13px 0">
+    <span class="kk-sr">Fine print: Not ATS friendly. Light on jargon. AI prototyped. Pro max manager.</span>
+    <input type="checkbox" id="kk-pause" class="kk-pause-i" aria-label="Pause the scrolling fine print">
+    <label for="kk-pause" class="kk-pause" aria-hidden="true"><span class="kk-pause-t"></span></label>
+    <div class="kk-track" aria-hidden="true" style="display:flex;width:max-content;gap:22px;white-space:nowrap;font-size:13px;letter-spacing:.02em;color:#2B2B2B;animation:kk-disclaim 60s linear infinite" style-hover="animation-play-state:paused">
+      <span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped</span><span aria-hidden="true">✳</span><span>Pro max manager</span><span aria-hidden="true">✳</span><span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped</span><span aria-hidden="true">✳</span><span>Pro max manager</span><span aria-hidden="true">✳</span>
+    </div>
+  </div>
+  <div style="max-width:1160px;margin:0 auto;padding:24px 24px 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.94rem;color:#575757">
+    <span>© 2026 KK · Still learning</span>
+    <div style="display:flex;gap:20px">
+      <a href="https://www.linkedin.com/in/kshitijakatare/" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 0">LinkedIn ↗</a>
+      <a href="https://www.youtube.com/@sochoaurseekhosaga" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 0">Podcast ↗</a>
+    </div>
+  </div>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+// To add episodes: copy the ID from the YouTube link (watch?v=ID)
+const EPISODES = ['X5Lurn7ptuo', 'Jvw1scxGrXc', 'UzbQqbgkbDI', 'z1Mf3BC7Mvo'];
+// Shorts: add the video ID (from youtube.com/shorts/ID) to show its cover; without one the card links to the Shorts tab
+const SHORTS = [
+  { id: '', title: 'Why Motivation Is Useless Without Action (The Harsh Truth About Self-Improvement)', views: '511 views' },
+  { id: '', title: 'Startups fail without THIS: Product-Market Fit', views: '2.5k views' },
+  { id: '', title: 'Escape Mediocrity: Lead, Own, Win & Party Harder 🚀 | Team Success Secrets', views: '107 views' },
+  { id: '', title: '🎙 Empower Her: Breaking Barriers in Tech | Vasu, GM & Global Engineering Leader at Contentstack 🚀', views: '172 views' },
+  { id: '', title: 'The Turning Point: Trusting Kids with Technology and Life Lessons', views: '559 views' },
+  { id: 'aCJuizLYU9M', title: 'AI Tsunami: Threat or Game-Changer?', views: '190 views' }
+];
+const TITLES = { aCJuizLYU9M: 'Riding the AI Tsunami' };
+const IMG = 'https://kshitija-site-new.vercel.app/images/';
+const COVERS = {
+  'the-awkward-pause-is-part-of-the-sentence': '272e3e_a5f145e5be074893b22ee489b5ab8bbb-mv2.png',
+  'i-put-a-spell-on-you-are-we-all-under-the-digital-charm': '272e3e_b01ff1d9f59d41faaa266a6ff281347b-mv2.jpeg',
+  'thrice-as-nice-the-rule-of-3-in-powerful-storytelling': '272e3e_0bacce6a04d1478e891995e03728e605-mv2.jpeg',
+  'the-internship-mela-skills-thrills-and-real-world-chills': '272e3e_36730c9adce54282bf4a332111e99dcc-mv2.jpeg',
+  'the-front-row-syndrome': '272e3e_67fb6b3b950e4ff89c9fd383b10b6357-mv2.jpeg'
+};
+const B = 'https://kshitija-site-new.vercel.app/post/';
+const IC = {
+  mic: 'M12 3a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3z M19 11a7 7 0 0 1-14 0 M12 18v3',
+  book: 'M2 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H2z M22 5h-7a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h8z',
+  spark: 'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z M19 16v4 M17 18h4',
+  users: 'M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2 M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M22 21v-2a4 4 0 0 0-3-3.9 M16 3.1a4 4 0 0 1 0 7.8',
+  file: 'M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z M14 3v6h6 M8 13h8 M8 17h5',
+  cut: 'M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M20 4L8.1 15.9 M14.5 14.5L20 20 M8.1 8.1L12 12',
+  palette: 'M12 3a9 9 0 1 0 0 18c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.2 0-1.1.9-2 2-2h2.4A3.6 3.6 0 0 0 21 11c0-4.4-4-8-9-8z M7.5 11h.01 M10 7.5h.01 M14 7.5h.01',
+  box: 'M21 8l-9-5-9 5v8l9 5 9-5z M3 8l9 5 9-5 M12 13v8',
+  rocket: 'M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2 M12 15l-3-3a22 22 0 0 1 2-4 12 12 0 0 1 11-5c0 3-1 8-5 11a22 22 0 0 1-4 2z M9 12H4s.6-3 2-4c1.6-1 5 0 5 0 M12 15v5s3-.6 4-2c1-1.6 0-5 0-5',
+  chat: 'M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-5.4A8 8 0 1 1 21 12z',
+  bag: 'M3 7h18v13H3z M8 7V4h8v3 M3 13h18',
+  eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  globe: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3a14 14 0 0 1 0 18 M12 3a14 14 0 0 0 0-18'
+};
+const T = (label, icon) => ({ label, d: IC[icon] });
+const POST_TAGS = {
+  'the-awkward-pause-is-part-of-the-sentence': [T('Voice', 'mic'), T('AI', 'spark')],
+  'world-wide-web-with-no-designers': [T('Design', 'palette'), T('Web', 'globe')],
+  'a-tale-of-two-learners': [T('Learning', 'book'), T('Future', 'spark')],
+  'i-put-a-spell-on-you-are-we-all-under-the-digital-charm': [T('Design', 'palette'), T('Teaching', 'book')],
+  'thrice-as-nice-the-rule-of-3-in-powerful-storytelling': [T('Storytelling', 'chat'), T('Workshop', 'users')],
+  'the-internship-mela-skills-thrills-and-real-world-chills': [T('Careers', 'bag'), T('People', 'users')],
+  'the-front-row-syndrome': [T('Behaviour', 'eye'), T('Learning', 'book')]
+};
+const POSTS = [
+  { date: 'November 2026', title: 'The awkward pause is part of the sentence', excerpt: 'The moment a product tells me to "speak clearly," I stop talking and start performing for the microphone...', slug: 'the-awkward-pause-is-part-of-the-sentence' },
+  { date: 'September 5, 2025', title: 'World Wide Web with no designers', excerpt: 'The Internet Without Designers, Functional, Forgettable, and Flat! Imagine opening your laptop one morning...', slug: 'world-wide-web-with-no-designers' },
+  { date: 'September 5, 2025', title: 'A Tale of Two Learners', excerpt: 'The Two Pictures I See. When I think about the future of education in India, two very different pictures come to mind...', slug: 'a-tale-of-two-learners' },
+  { date: 'December 19, 2024', title: '"I Put a Spell on You: Are We All Under the Digital Charm?"', excerpt: "We're Not Just Designing It—We're Living It. I'm teaching Behavioral Design with Gamification to Bachelor of Design students...", slug: 'i-put-a-spell-on-you-are-we-all-under-the-digital-charm' },
+  { date: 'July 28, 2024', title: '"Thrice as Nice: The Rule of 3 in Powerful Storytelling!"', excerpt: 'Last week, I had the privilege of attending a transformative Business Storytelling Workshop organized by Contentstack and...', slug: 'thrice-as-nice-the-rule-of-3-in-powerful-storytelling' },
+  { date: 'June 27, 2024', title: '"The Internship Mela: Skills, Thrills, and Real-World Chills"', excerpt: 'Picture this: A bustling office, chai breaks, and a group of wide-eyed interns eager to make their mark...', slug: 'the-internship-mela-skills-thrills-and-real-world-chills' },
+  { date: 'May 11, 2024', title: 'The "Front-Row" Syndrome', excerpt: 'Unravelling the Mystery of the Empty First Row. Have you ever walked into a seminar, webinar, or classroom set up just like...', slug: 'the-front-row-syndrome' }
+];
+class Component extends DCLogic {
+  state = { titles: { ...TITLES } };
+  rails = {};
+  mkRef = k => el => { this.rails[k] = el; };
+  epRef = this.mkRef('Ep'); shRef = this.mkRef('Sh'); blRef = this.mkRef('Bl');
+  scrollRail = (k, dir) => {
+    const r = this.rails[k]; if (!r) return;
+    const c = r.firstElementChild;
+    r.scrollLeft += dir * (c ? c.getBoundingClientRect().width + 20 : 320);
+  };
+  componentDidMount() {
+    EPISODES.forEach(id => {
+      if (this.state.titles[id]) return;
+      fetch('https://noembed.com/embed?url=' + encodeURIComponent('https://www.youtube.com/watch?v=' + id))
+        .then(r => r.json()).then(d => { if (d && d.title) this.setState(s => ({ titles: { ...s.titles, [id]: d.title } })); })
+        .catch(() => {});
+    });
+  }
+  renderVals() {
+    const t = this.state.titles;
+    const yt = (id, short) => ({ url: short ? 'https://www.youtube.com/shorts/' + id : 'https://www.youtube.com/watch?v=' + id, thumb: 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg' });
+    return {
+      epRef: this.epRef, shRef: this.shRef, blRef: this.blRef,
+      prevEp: () => this.scrollRail('Ep', -1), nextEp: () => this.scrollRail('Ep', 1),
+      prevSh: () => this.scrollRail('Sh', -1), nextSh: () => this.scrollRail('Sh', 1),
+      prevBl: () => this.scrollRail('Bl', -1), nextBl: () => this.scrollRail('Bl', 1),
+      tags: [T('Product writing', 'box'), T('Scripts', 'file'), T('Editing', 'cut'), T('Learning content', 'book'), T('Design & people', 'palette')],
+      podTags: [T('Interviews', 'mic'), T('Leadership', 'users'), T('Startups', 'rocket'), T('AI', 'spark'), T('Learning', 'book')],
+      episodes: EPISODES.map((id, i) => ({ ...yt(id), num: 'Episode ' + (i + 1), title: t[id] || 'Socho Aur Seekho Saga' })),
+      shorts: SHORTS.map(s => s.id ? { ...s, ...yt(s.id, true), hasThumb: true } : { ...s, url: 'https://www.youtube.com/@sochoaurseekhosaga/shorts', thumb: '', hasThumb: false }),
+      posts: POSTS.map(p => ({ ...p, tags: POST_TAGS[p.slug] || [], href: B + p.slug + '/', cover: COVERS[p.slug] ? IMG + COVERS[p.slug] : '', hasCover: !!COVERS[p.slug] }))
+    };
+  }
+}
+</script>
+</body>
+</html>
