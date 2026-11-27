@@ -31,6 +31,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #111;outline-offset:3px}
 .kk-pause-i:checked ~ .kk-track{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.kk-track{animation:none!important}.kk-ticker{overflow-x:auto}.kk-pause{display:none}}
 @media (max-width:700px){.kk-hd{flex-wrap:nowrap!important;gap:12px!important}.kk-hd>a{flex:none}.kk-nav{flex-wrap:nowrap!important;overflow-x:auto;min-width:0;flex:1;gap:10px 16px!important;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 88%,transparent);mask-image:linear-gradient(to right,#000 88%,transparent)}.kk-nav::-webkit-scrollbar{display:none}}
+.kk-loc{position:relative}.kk-loc::after{content:attr(data-tip);position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);background:#F0EEE9;color:#111;font-size:.8rem;font-weight:600;line-height:1;padding:7px 12px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .35s cubic-bezier(.16,1,.3,1)}.kk-loc:hover::after,.kk-loc:focus-visible::after{opacity:1;transform:translate(-50%,0)}.kk-loc:focus-visible{outline:2px solid var(--kk-y);outline-offset:3px}
 .kk-dot{display:inline-block;width:.16em;height:.16em;margin-left:.05em;border-radius:50%;background:var(--kk-y)}
 [style*="background:#fff;border-radius"]{transition:transform .7s cubic-bezier(.16,1,.3,1),border-radius .7s cubic-bezier(.16,1,.3,1)}
 @media (hover:hover){[style*="background:#fff;border-radius"]:hover{transform:translateY(-8px) rotate(-.6deg);border-radius:34px}}
@@ -197,11 +198,17 @@ h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
   </section>
 
   <section style="max-width:1160px;margin:0 auto;padding:0 24px 96px">
-    <div style="background:#111;color:#F0EEE9;border-radius:28px;padding:clamp(32px,6vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;align-items:end">
-      <h2 style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1;letter-spacing:-.05em">Got an idea?</h2>
+    <div style="background:#111;color:#F0EEE9;border-radius:28px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px 32px;align-items:center">
+      <h2 style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1;letter-spacing:-.05em">Got an idea?<br>Want to talk?</h2>
       <div>
-        <p style="margin:0 0 22px;color:#E4E1DA">Products · Writing · Teaching · Ideas</p>
-        <a class="kk-on-dark" href="hello.html" style="display:inline-flex;align-items:center;min-height:44px;background:#F0EEE9;color:#111;border-radius:999px;padding:10px 22px;font-weight:600" style-hover="background:#fff;color:#111">Say hello →</a>
+        <p style="margin:0 0 14px;color:#E4E1DA">Products · Writing · Teaching · Ideas</p>
+        <ul aria-label="Ways to reach me" style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px">
+          <li><button type="button" class="kk-on-dark" onClick="{{ copyMail }}" aria-label="Copy email address" title="Copy email" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9;background:transparent;padding:0;cursor:pointer" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"></rect><path d="M3.5 7l8.5 6 8.5-6"></path></svg></button></li>
+          <li><a class="kk-on-dark" href="https://www.linkedin.com/in/kshitijakatare/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10.5v6M8 7.5v.01M12 16.5v-6M12 13c0-1.5 1-2.5 2.3-2.5s2.2.9 2.2 2.5v3.5"></path></svg></a></li>
+          <li><a class="kk-on-dark" href="https://topmate.io/kshitija_katare" target="_blank" rel="noopener noreferrer" aria-label="Topmate" title="Topmate" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4M9 14.5l2 2 4-4"></path></svg></a></li>
+          <li><span class="kk-loc" role="img" aria-label="Location: Mumbai, India" data-tip="Mumbai, India" tabindex="0" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9;cursor:default" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0113 0c0 4.8-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.3"></circle></svg></span></li>
+        </ul>
+        
       </div>
     </div>
   </section>
@@ -281,6 +288,7 @@ const POSTS = [
   { date: 'June 27, 2024', title: '"The Internship Mela: Skills, Thrills, and Real-World Chills"', excerpt: 'Picture this: A bustling office, chai breaks, and a group of wide-eyed interns eager to make their mark...', slug: 'the-internship-mela-skills-thrills-and-real-world-chills' },
   { date: 'May 11, 2024', title: 'The "Front-Row" Syndrome', excerpt: 'Unravelling the Mystery of the Empty First Row. Have you ever walked into a seminar, webinar, or classroom set up just like...', slug: 'the-front-row-syndrome' }
 ];
+const copyMail = ev => { const b = ev.currentTarget, s = b.querySelector('svg'), t = 'kshitijakatare@gmail.com'; const done = () => { if (!s) return; const o = s.innerHTML; s.innerHTML = '<path d="M5 12.5l4.5 4.5L19 7.5"></path>'; b.title = 'Copied!'; setTimeout(() => { s.innerHTML = o; b.title = 'Copy email'; }, 1500); }; const fb = () => { const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) {} a.remove(); done(); }; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fb); else fb(); };
 class Component extends DCLogic {
   state = { titles: { ...TITLES } };
   rails = {};
@@ -303,7 +311,7 @@ class Component extends DCLogic {
     const t = this.state.titles;
     const yt = (id, short) => ({ url: short ? 'https://www.youtube.com/shorts/' + id : 'https://www.youtube.com/watch?v=' + id, thumb: 'https://i.ytimg.com/vi/' + id + '/hqdefault.jpg' });
     return {
-      epRef: this.epRef, shRef: this.shRef, blRef: this.blRef,
+      copyMail, epRef: this.epRef, shRef: this.shRef, blRef: this.blRef,
       prevEp: () => this.scrollRail('Ep', -1), nextEp: () => this.scrollRail('Ep', 1),
       prevSh: () => this.scrollRail('Sh', -1), nextSh: () => this.scrollRail('Sh', 1),
       prevBl: () => this.scrollRail('Bl', -1), nextBl: () => this.scrollRail('Bl', 1),

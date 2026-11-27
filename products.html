@@ -31,6 +31,7 @@ a:focus-visible{outline:2px solid #111;outline-offset:3px}
 .kk-pause-i:checked ~ .kk-track{animation-play-state:paused!important}
 @media (prefers-reduced-motion:reduce){.kk-track{animation:none!important}.kk-ticker{overflow-x:auto}.kk-pause{display:none}}
 @media (max-width:700px){.kk-hd{flex-wrap:nowrap!important;gap:12px!important}.kk-hd>a{flex:none}.kk-nav{flex-wrap:nowrap!important;overflow-x:auto;min-width:0;flex:1;gap:10px 16px!important;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 88%,transparent);mask-image:linear-gradient(to right,#000 88%,transparent)}.kk-nav::-webkit-scrollbar{display:none}}
+.kk-loc{position:relative}.kk-loc::after{content:attr(data-tip);position:absolute;top:calc(100% + 10px);left:50%;transform:translate(-50%,-4px);background:#F0EEE9;color:#111;font-size:.8rem;font-weight:600;line-height:1;padding:7px 12px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .35s cubic-bezier(.16,1,.3,1)}.kk-loc:hover::after,.kk-loc:focus-visible::after{opacity:1;transform:translate(-50%,0)}.kk-loc:focus-visible{outline:2px solid var(--kk-y);outline-offset:3px}
 .kk-dot{display:inline-block;width:.16em;height:.16em;margin-left:.05em;border-radius:50%;background:var(--kk-y)}
 [style*="background:#fff;border-radius"]{transition:transform .7s cubic-bezier(.16,1,.3,1),border-radius .7s cubic-bezier(.16,1,.3,1)}
 @media (hover:hover){[style*="background:#fff;border-radius"]:hover{transform:translateY(-8px) rotate(-.6deg);border-radius:34px}}
@@ -220,11 +221,17 @@ h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
   </section>
 
   <section style="max-width:1160px;margin:0 auto;padding:0 24px 96px">
-    <div style="background:#111;color:#F0EEE9;border-radius:28px;padding:clamp(32px,6vw,64px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px;align-items:end">
-      <h2 style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1;letter-spacing:-.05em">Have something interesting to talk about?</h2>
+    <div style="background:#111;color:#F0EEE9;border-radius:28px;padding:clamp(24px,4vw,40px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px 32px;align-items:center">
+      <h2 style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1;letter-spacing:-.05em">Got an idea?<br>Want to talk?</h2>
       <div>
-        <p style="margin:0 0 22px;max-width:44ch;color:#E4E1DA">Products, writing, teaching, or an idea that hasn't quite found its shape. A simple hello is plenty.</p>
-        <a class="kk-on-dark" href="hello.html" style="display:inline-flex;align-items:center;min-height:44px;background:#F0EEE9;color:#111;border-radius:999px;padding:10px 22px;font-weight:600" style-hover="background:#fff;color:#111">Say hello →</a>
+        <p style="margin:0 0 14px;color:#E4E1DA">Products · Writing · Teaching · Ideas</p>
+        <ul aria-label="Ways to reach me" style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px">
+          <li><button type="button" class="kk-on-dark" onClick="{{ copyMail }}" aria-label="Copy email address" title="Copy email" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9;background:transparent;padding:0;cursor:pointer" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2"></rect><path d="M3.5 7l8.5 6 8.5-6"></path></svg></button></li>
+          <li><a class="kk-on-dark" href="https://www.linkedin.com/in/kshitijakatare/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 10.5v6M8 7.5v.01M12 16.5v-6M12 13c0-1.5 1-2.5 2.3-2.5s2.2.9 2.2 2.5v3.5"></path></svg></a></li>
+          <li><a class="kk-on-dark" href="https://topmate.io/kshitija_katare" target="_blank" rel="noopener noreferrer" aria-label="Topmate" title="Topmate" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2"></rect><path d="M3.5 9.5h17M8 3v4M16 3v4M9 14.5l2 2 4-4"></path></svg></a></li>
+          <li><span class="kk-loc" role="img" aria-label="Location: Mumbai, India" data-tip="Mumbai, India" tabindex="0" style="display:inline-grid;place-items:center;width:48px;height:48px;border:1.5px solid #F0EEE9;border-radius:50%;color:#F0EEE9;cursor:default" style-hover="background:#F0EEE9;color:#111"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0113 0c0 4.8-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.3"></circle></svg></span></li>
+        </ul>
+        
       </div>
     </div>
   </section>
@@ -232,15 +239,15 @@ h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
 
 <footer style="border-top:1px dotted var(--kk-y)">
   <div class="kk-ticker" role="note" aria-label="Fine print" style="position:relative;overflow:hidden;border-bottom:1px dotted var(--kk-y);padding:13px 0">
-    <span class="kk-sr">Fine print: Not ATS friendly. Light on jargon. AI prototyped, no designers harmed. Manager level: pro max. Decent IQ, amazing EQ, obnoxious JQ.</span>
+    <span class="kk-sr">Fine print: Not ATS friendly. Light on jargon. AI prototyped. Pro max manager.</span>
     <input type="checkbox" id="kk-pause" class="kk-pause-i" aria-label="Pause the scrolling fine print">
     <label for="kk-pause" class="kk-pause" aria-hidden="true"><span class="kk-pause-t"></span></label>
     <div class="kk-track" aria-hidden="true" style="display:flex;width:max-content;gap:22px;white-space:nowrap;font-size:13px;letter-spacing:.02em;color:#2B2B2B;animation:kk-disclaim 60s linear infinite" style-hover="animation-play-state:paused">
-      <span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped, no designers harmed</span><span aria-hidden="true">✳</span><span>Manager level: pro max</span><span aria-hidden="true">✳</span><span>Decent IQ, amazing EQ, obnoxious JQ</span><span aria-hidden="true">✳</span><span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped, no designers harmed</span><span aria-hidden="true">✳</span><span>Manager level: pro max</span><span aria-hidden="true">✳</span><span>Decent IQ, amazing EQ, obnoxious JQ</span><span aria-hidden="true">✳</span>
+      <span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped</span><span aria-hidden="true">✳</span><span>Pro max manager</span><span aria-hidden="true">✳</span><span style="font-weight:700;color:#111">Fine print:</span><span>Not ATS friendly</span><span aria-hidden="true">✳</span><span>Light on jargon</span><span aria-hidden="true">✳</span><span>AI prototyped</span><span aria-hidden="true">✳</span><span>Pro max manager</span><span aria-hidden="true">✳</span>
     </div>
   </div>
   <div style="max-width:1160px;margin:0 auto;padding:24px 24px 40px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:.94rem;color:#575757">
-    <span>© 2026 Kshitija Katare · Still learning.</span>
+    <span>© 2026 KK · Still learning</span>
     <div style="display:flex;gap:20px">
       <a href="https://www.linkedin.com/in/kshitijakatare/" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 0">LinkedIn ↗</a>
       <a href="https://www.youtube.com/@sochoaurseekhosaga" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:10px 0">Podcast ↗</a>
@@ -249,10 +256,11 @@ h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
 </footer>
 </x-dc>
 <script type="text/x-dc" data-dc-script>
+const copyMail = ev => { const b = ev.currentTarget, s = b.querySelector('svg'), t = 'kshitijakatare@gmail.com'; const done = () => { if (!s) return; const o = s.innerHTML; s.innerHTML = '<path d="M5 12.5l4.5 4.5L19 7.5"></path>'; b.title = 'Copied!'; setTimeout(() => { s.innerHTML = o; b.title = 'Copy email'; }, 1500); }; const fb = () => { const a = document.createElement('textarea'); a.value = t; a.style.cssText = 'position:fixed;opacity:0'; document.body.appendChild(a); a.select(); try { document.execCommand('copy'); } catch (e) {} a.remove(); done(); }; if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, fb); else fb(); };
 class Component extends DCLogic {
   renderVals() {
     return {
-      gaps: [
+      copyMail, gaps: [
         { t: 'Access', d: 'M8 15a4 4 0 110-8 4 4 0 010 8zM11 11h10M18 11v3M21 11v2' },
         { t: 'Exposure', d: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12zM12 15a3 3 0 100-6 3 3 0 000 6z' },
         { t: 'Knowing what to do next', d: 'M12 3a9 9 0 100 18 9 9 0 000-18zM15.5 8.5l-2 5-5 2 2-5z' }
