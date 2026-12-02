@@ -207,14 +207,17 @@ h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
         <p style="margin:0 0 16px;font-size:.88rem;color:#575757">Behind the screens</p>
         <h2 id="behind" style="text-transform:lowercase;margin:0;font-weight:700;font-size:clamp(2rem,4.5vw,3.2rem);line-height:1;letter-spacing:-.05em">The decisions don't fit inside a product screenshot.</h2>
       </div>
-      <p style="margin:0;max-width:52ch;text-wrap:pretty">The work includes discussions that take longer than expected: what's essential, what can wait, what will confuse users, how the teams will deliver it, and whether the experience is ready. I enjoy that side of product ownership too.</p>
+      <p style="margin:0;max-width:52ch;text-wrap:pretty">Three problems I've worked on: what was in the way, what I weighed, and what we chose.</p>
     </div>
-    <div style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:32px">
+    <div style="margin-top:40px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px">
       <sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
-        <div style="border-top:1px dotted var(--kk-y);padding-top:18px">
-          <p style="margin:0 0 10px;font-size:.85rem;color:#575757">{{ s.label }}</p>
-          <h3 style="text-transform:lowercase;margin:0 0 8px;font-weight:700;font-size:1.4rem;letter-spacing:-.02em">{{ s.title }}</h3>
-          <p style="margin:0;max-width:40ch">{{ s.body }}</p>
+        <div style="border-top:1px dotted var(--kk-y);padding-top:18px;display:flex;flex-direction:column;gap:14px">
+          <p style="margin:0;font-size:.85rem;color:#575757">{{ s.label }}</p>
+          <h3 style="text-transform:lowercase;margin:0;font-weight:700;font-size:1.4rem;line-height:1.1;letter-spacing:-.02em">{{ s.title }}</h3>
+          <p style="margin:0;max-width:40ch"><span style="display:block;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#575757">The problem</span>{{ s.problem }}</p>
+          <p style="margin:0;max-width:40ch"><span style="display:block;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#575757">The trade-off</span>{{ s.weighed }}</p>
+          <p style="margin:0;max-width:40ch"><span style="display:block;font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#575757">What we chose</span>{{ s.chose }}</p>
+          <p style="margin:0;max-width:40ch;font-weight:600;border-left:3px solid var(--kk-y);padding-left:12px">{{ s.proof }}</p>
         </div>
       </sc-for>
     </div>
@@ -315,9 +318,9 @@ class Component extends DCLogic {
         { label: '03 / Lungoor suite', title: 'Coach', status: 'MVP stage', body: "An evolving direction around speaking, communication practice and useful feedback. I'm interested in how people can grow more confident without feeling judged by a machine.", link: '', hasLink: false }
       ],
       steps: [
-        { label: '01 / Understand', title: 'Who is it really for?', body: 'Real users, context, barriers and the business problem. No feature list can replace this.' },
-        { label: '02 / Decide', title: 'What matters now?', body: 'Priorities, UX trade-offs, scope, coordination and decisions that hold up after the meeting.' },
-        { label: '03 / Learn', title: 'Did it help?', body: 'Feedback, testing, release checks and the next iteration, rather than assuming a launch is the finish line.' }
+        { label: '01 / EdQuest', title: 'Learners had ability, not a next step', problem: 'Students were capable, but lacked access, exposure and a clear idea of what to do next.', weighed: 'A bigger catalogue of content, or a clearer path from learning to real opportunity.', chose: 'Link learning to the world outside the classroom first, and keep it simple for institutions to support.', proof: 'Grounded in edba Academy: 2,000+ students mentored, 75+ internships created.' },
+        { label: '02 / Lungoor Voice', title: 'Dictation that sounds like you', problem: 'Voice tools get the words down but flatten how people actually sound.', weighed: 'Raw speed and accuracy, or tone, context, language and comfort.', chose: 'Dictation inside the apps people already use, with polishing, commands and personal writing styles.', proof: 'Live and available for Mac.' },
+        { label: '03 / Lungoor Coach', title: 'Practice without feeling judged', problem: 'Speaking practice helps, but feedback from a machine can make people less confident.', weighed: 'Sharper, more detailed feedback, or feedback people feel safe receiving.', chose: 'Keep it at MVP stage and learn from real feedback before scaling.', proof: 'In MVP, being shaped by feedback.' }
       ]
     };
   }
