@@ -177,7 +177,7 @@ h1 .kk-dot{animation:kk-drop .7s cubic-bezier(.16,1,.3,1) .9s backwards}
     <div ref="{{ blRef }}" style="display:grid;grid-auto-flow:column;grid-auto-columns:min(84%,340px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:12px;scrollbar-width:thin">
       <sc-for list="{{ posts }}" as="p" hint-placeholder-count="4">
         <a href="{{ p.href }}" style="scroll-snap-align:start;display:flex;flex-direction:column;gap:12px;background:#fff;border-radius:20px;overflow:hidden" style-hover="color:#111">
-          <div style="position:relative;aspect-ratio:16/10;background:#111;color:#F0EEE9;display:grid;place-items:end start;padding:18px;overflow:hidden">
+          <div style="position:relative;aspect-ratio:2056/765;background:#111;color:#F0EEE9;display:grid;place-items:end start;padding:18px;overflow:hidden">
             <span style="text-transform:lowercase;font-weight:700;font-size:1.3rem;line-height:1.1;letter-spacing:-.02em;max-width:16ch">{{ p.title }}</span>
             <sc-if value="{{ p.hasCover }}" hint-placeholder-val="{{ true }}">
               <img src="{{ p.cover }}" alt="{{ p.title }}" loading="lazy" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
@@ -247,11 +247,13 @@ const SHORTS = [
 const TITLES = { aCJuizLYU9M: 'Riding the AI Tsunami' };
 const IMG = 'https://kshitija-site-new.vercel.app/images/';
 const COVERS = {
-  'the-awkward-pause-is-part-of-the-sentence': '272e3e_a5f145e5be074893b22ee489b5ab8bbb-mv2.png',
-  'i-put-a-spell-on-you-are-we-all-under-the-digital-charm': '272e3e_b01ff1d9f59d41faaa266a6ff281347b-mv2.jpeg',
-  'thrice-as-nice-the-rule-of-3-in-powerful-storytelling': '272e3e_0bacce6a04d1478e891995e03728e605-mv2.jpeg',
-  'the-internship-mela-skills-thrills-and-real-world-chills': '272e3e_36730c9adce54282bf4a332111e99dcc-mv2.jpeg',
-  'the-front-row-syndrome': '272e3e_67fb6b3b950e4ff89c9fd383b10b6357-mv2.jpeg'
+  'the-awkward-pause-is-part-of-the-sentence': 'images/blogs/the-awkward-pause-is-part-of-the-sentence.webp',
+  'world-wide-web-with-no-designers': 'images/blogs/world-wide-web-with-no-designers.webp',
+  'a-tale-of-two-learners': 'images/blogs/a-tale-of-two-learners.webp',
+  'i-put-a-spell-on-you-are-we-all-under-the-digital-charm': 'images/blogs/i-put-a-spell-on-you-are-we-all-under-the-digital-charm.webp',
+  'thrice-as-nice-the-rule-of-3-in-powerful-storytelling': 'images/blogs/thrice-as-nice-the-rule-of-3-in-powerful-storytelling.webp',
+  'the-internship-mela-skills-thrills-and-real-world-chills': 'images/blogs/the-internship-mela-skills-thrills-and-real-world-chills.webp',
+  'the-front-row-syndrome': 'images/blogs/the-front-row-syndrome.webp'
 };
 const B = 'https://kshitija-site-new.vercel.app/post/';
 const IC = {
@@ -319,7 +321,7 @@ class Component extends DCLogic {
       podTags: [T('Interviews', 'mic'), T('Leadership', 'users'), T('Startups', 'rocket'), T('AI', 'spark'), T('Learning', 'book')],
       episodes: EPISODES.map((id, i) => ({ ...yt(id), num: 'Episode ' + (i + 1), title: t[id] || 'Socho Aur Seekho Saga' })),
       shorts: SHORTS.map(s => s.id ? { ...s, ...yt(s.id, true), hasThumb: true } : { ...s, url: 'https://www.youtube.com/@sochoaurseekhosaga/shorts', thumb: '', hasThumb: false }),
-      posts: POSTS.map(p => ({ ...p, tags: POST_TAGS[p.slug] || [], href: B + p.slug + '/', cover: COVERS[p.slug] ? IMG + COVERS[p.slug] : '', hasCover: !!COVERS[p.slug] }))
+      posts: POSTS.map(p => ({ ...p, tags: POST_TAGS[p.slug] || [], href: B + p.slug + '/', cover: COVERS[p.slug] || '', hasCover: !!COVERS[p.slug] }))
     };
   }
 }
